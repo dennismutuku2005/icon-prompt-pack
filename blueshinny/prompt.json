@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "template_description": "3D photorealistic icon generator. Change only icon_name to create a new icon.",
+  "icon_name": "YOUR_ICON_NAME_HERE",
+  "text_prompt": "Ultra-detailed 3D icon of a {icon_name}. Photorealistic, high-gloss metallic-blue lacquer finish, deep reflective specular highlights, subtle micro-scratches for realism, beveled edges, crisp geometry. Studio three-point lighting, soft shadows (gentle drop shadow), shallow depth of field, slightly glossy rim light to emphasize edges. Camera: isometric/45-degree angle, slight top-down tilt. Background: fully transparent (isolated object). Style: realistic product render, Octane/Cycles-like quality, no text, no watermark, no extra objects.",
+  "render_settings": {
+    "resolution": [4096, 4096],
+    "aspect_ratio": "1:1",
+    "file_format": "png",
+    "transparent_background": true,
+    "alpha_channel": true,
+    "samples": 2500,
+    "denoise": true,
+    "seed": null
+  },
+  "material_and_color": {
+    "primary_color": "metallic blue",
+    "finish": "high-gloss lacquer",
+    "specular": 0.9,
+    "roughness": 0.08,
+    "metallic": 0.15,
+    "subtle_surface_imperfections": true
+  },
+  "lighting": {
+    "type": "studio",
+    "key_light": {"intensity": "strong", "angle": "45deg"},
+    "fill_light": {"intensity": "medium"},
+    "rim_light": {"intensity": "low", "color": "cool"},
+    "environment_map": "studio_hdr"
+  },
+  "composition": {
+    "camera_angle": "isometric_45",
+    "camera_distance": "close",
+    "object_centered": true,
+    "padding": 0.08
+  },
+  "post_processing": {
+    "sharpen": true,
+    "contrast_adjust": "slight",
+    "gloss_boost": "subtle",
+    "remove_background_artifacts": true
+  },
+  "instructions_for_generator": [
+    "Replace {icon_name} with the single-word or short-phrase name of the icon before sending to the model.",
+    "Only change the icon_name value; keep other fields to preserve the 'blue & shiny realistic' look.",
+    "Do not include additional text in the image. Provide single isolated object on transparent background."
+  ]
+}
